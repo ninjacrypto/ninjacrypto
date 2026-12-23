@@ -8,40 +8,6 @@
 
 ---
 
-### `$ whoami`
-
-```go
-package main
-
-type Engineer struct {
-    Role       string
-    Focus      []string
-    Languages  []string
-    Principles []string
-}
-
-func main() {
-    me := Engineer{
-        Role: "Senior Blockchain & Backend Engineer",
-        Focus: []string{
-            "smart contracts and dApp backends",
-            "Web3 infrastructure and indexing",
-            "distributed systems and API platforms",
-            "cloud-native, performance-critical services",
-        },
-        Languages: []string{"Go", "Rust", "Solidity", "Ruby", "Node.js", "Python"},
-        Principles: []string{
-            "security first",
-            "clean architecture",
-            "measurable performance gains",
-        },
-    }
-    _ = me
-}
-```
-
----
-
 ### 🛠️ Toolbox
 
 <p align="left">
